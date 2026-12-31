@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 36" fill="none" stroke="#d8b875" stroke-width="1.2" stroke-linecap="round">
+ <g id="branch">
+  <path d="M104 18Q82 4 67 15T17 17H2M104 18Q85 31 68 23Q54 15 36 21M84 17Q76 9 66 8M58 19Q40 7 28 15M100 18H79"/>
+  <path fill="#d8b875" d="M103 18Q93 16 93 9Q100 10 103 18ZM99 19Q93 28 85 28Q88 21 99 19ZM66 8Q57 9 54 3Q64 2 66 8ZM61 22Q54 31 45 27Q52 21 61 22ZM30 18Q19 13 14 8Q26 8 30 18Z"/>
+  <circle cx="7" cy="17" r="2" fill="#d8b875"/>
+ </g>
+ <use href="#branch" transform="translate(240 0) scale(-1 1)"/>
+ <path fill="#d8b875" d="M120 2L124 14 135 18 124 22 120 34 116 22 105 18 116 14Z"/>
+</svg>

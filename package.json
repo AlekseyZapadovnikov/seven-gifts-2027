@@ -1,0 +1,30 @@
+{
+  "name": "seven-gifts-2027",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "backend": "node scripts/bundle.mjs",
+    "print": "python scripts/print.py",
+    "test": "npm run backend && node --test tests/backend.test.mjs && npm run build && node tests/site.mjs"
+  },
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^6.0.2",
+    "@fontsource/eb-garamond": "^6.0.2",
+    "@fontsource/manrope": "^6.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "playwright": "^1.61.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}
