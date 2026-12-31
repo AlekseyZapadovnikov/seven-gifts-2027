@@ -1,0 +1,7 @@
+reportlab==5.2.0
+Pillow==13.0.0
+qrcode==8.3.1
+zxing-cpp==3.2.3
+PyMuPDF==2.3
+CairoSVG==2.9.1
+fonttools[woff]==4.69.1

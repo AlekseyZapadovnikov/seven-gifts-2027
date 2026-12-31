@@ -120,8 +120,13 @@ function App() {
   const sphere = spheres.find(s => hash === '#/' + s.id)
   useEffect(() => {
     const change = () => setHash(location.hash)
+    const pause = () => document.documentElement.classList.toggle('paused', document.hidden)
     window.addEventListener('hashchange', change)
-    return () => window.removeEventListener('hashchange', change)
+    document.addEventListener('visibilitychange', pause)
+    return () => {
+      window.removeEventListener('hashchange', change)
+      document.removeEventListener('visibilitychange', pause)
+    }
   }, [])
   useEffect(() => {
     document.title = (sphere ? sphere.name + ' · ' : '') + config.title + ' — ' + config.year

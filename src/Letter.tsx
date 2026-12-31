@@ -46,13 +46,25 @@ export function Letter({sphere, heading, saved}: {
   useLayoutEffect(() => {
     const field = input.current!
     const resize = () => {
+      const scroll = window.scrollY
       field.style.height = 'auto'
       field.style.height = field.scrollHeight + 2 + 'px'
+      if (scroll !== window.scrollY) window.scrollTo(0, scroll)
     }
-    const observer = new ResizeObserver(resize)
-    observer.observe(field.parentElement!)
+    let width = field.clientWidth
+    let frame = 0
+    const observer = new ResizeObserver(() => {
+      if (width === field.clientWidth) return
+      width = field.clientWidth
+      cancelAnimationFrame(frame)
+      frame = requestAnimationFrame(resize)
+    })
+    observer.observe(field)
     resize()
-    return () => observer.disconnect()
+    return () => {
+      observer.disconnect()
+      cancelAnimationFrame(frame)
+    }
   }, [draft.letter])
   useLayoutEffect(() => () => active.current?.abort(), [])
 

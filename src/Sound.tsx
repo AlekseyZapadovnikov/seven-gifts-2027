@@ -87,6 +87,7 @@ export function Sound({ref}: {ref: Ref<Sound>}) {
       track.current = null
       setEnabled(false)
     } else {
+      if (!window.AudioContext) return
       track.current = music()
       void track.current.ctx.resume()
       setEnabled(true)

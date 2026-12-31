@@ -237,6 +237,7 @@ header h1 {
 .paper .action { margin: 1em auto 0; background: #683821; color: #fff3d4; border-color: #835635 }
 .paper :focus-visible { outline-color: #86431f }
 .intro, .write { padding-top: calc(var(--top) + 54px) }
+.write .sound, .intro .sound { position: absolute }
 .introduction { font-size: clamp(19px, 5.2vw, 22px); line-height: 1.28 }
 .introduction h1 { margin-bottom: .7em }
 .introduction p { margin: .63em auto; text-wrap: balance }
@@ -361,6 +362,7 @@ textarea { min-height: 164px; overflow: hidden; resize: none; font: 20px/1.48 va
   .constellation { width: min(84vw, 52vh, 560px) }
   .post { width: min(60vh, 500px) }
 }
+.paused *, .paused *::before, .paused *::after { animation-play-state: paused !important }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important }
 }
